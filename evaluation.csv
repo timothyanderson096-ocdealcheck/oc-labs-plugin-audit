@@ -1,0 +1,2 @@
+provider,workflow,period,paid_job_reference,receipts_aud,refunds_aud,delivery_cost_aud,acquisition_cost_aud,verified_savings_aud,tool_cost_aud,net_return_aud,roi_percent,evidence
+Example only,Illustrative test,Sample,Example-01,300,0,150,50,0,25,75,33.33,Illustration only - replace privately
